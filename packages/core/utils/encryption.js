@@ -3,7 +3,7 @@ import { bytesToHex, hexToBytes } from '@noble/hashes/utils.js';
 const isDev = import.meta.env.DEV;
 
 export function getRandomUint8Array(length) {
-  return window.crypto.getRandomValues(new Uint8Array(length));
+  return crypto.getRandomValues(new Uint8Array(length));
 }
 
 const localMockHash = '1d9853c914db4081c2669018693001ce3b87a09be5cd408ba6f29f9945cb3b26'; // flower1234

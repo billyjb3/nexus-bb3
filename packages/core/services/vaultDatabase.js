@@ -49,7 +49,7 @@ addAuthStateListener(({ userId }) => {
 
 export function createVault(id, name, value) {
   return update(ref(database, uid), {
-    ['/vaultList']: { id: name },
+    ['/vaultList']: { [id]: name },
     [`/vaults/${id}`]: value,
   })
     .then(() => ({ status: 'success' }))

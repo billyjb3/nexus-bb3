@@ -50,8 +50,8 @@ export function createVault(vaultName, password, data) {
     pending.set(requestId, (response) => {
       const { status, data, error } = response;
       if (status === 'error') reject(error);
-      databaseCreateVault(crypto.randomUUID(), password, data)
-        .then((result) => result)
+      databaseCreateVault(crypto.randomUUID(), vaultName, data)
+        .then((result) => resolve(result))
         .catch((error) => {
           worker.postMessage({ operation: 'clearState' });
           reject(error);
