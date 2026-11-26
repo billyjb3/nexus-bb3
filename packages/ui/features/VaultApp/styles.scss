@@ -4,7 +4,14 @@
   max-height: 80vh;
   overflow-y: scroll;
   border-collapse: collapse;
+  table-layout: fixed;
   //justify-self: start;
+}
+
+.vaultTable thead, tbody {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
 }
 
 .vaultTable input {

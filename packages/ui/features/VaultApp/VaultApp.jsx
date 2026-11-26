@@ -1,31 +1,34 @@
-import React, { useState, useEffect } from 'react';
-import { PageRoute } from '@billyjb3/global-react';
-import { useVaultDatabase, useAuthContext } from '@nexus-bb3/core';
-import { getMockData, DataTable } from '../../components';
+import React from 'react';
 import LoadingPage from '../LoadingPage/LoadingPage.jsx';
-import VaultCreationPage from './VaultCreationPage.jsx';
+import ErrorPage from '../ErrorPage/ErrorPage.jsx';
+import VaultController from './VaultController.jsx';
+import VaultEntriesTable from './VaultEntriesTable.jsx';
+import VaultEntry from './VaultEntry.jsx';
 import './styles.scss';
 
-const VaultApp = () => {
-  const { userData } = useAuthContext();
-  const { vaultListData: { isLoading, vaultList } } = useVaultDatabase(userData);
+const VaultApp = (props) => {
+  const { vaultState } = props;
+  const { isLoading, error } = vaultState;
 
-  return isLoading ? <LoadingPage /> : (
-    <div className="flex-grow color-bg-primary color-text-primary body">
-      {!vaultList ? (
-        <VaultCreationPage />
-      ) : (
-        <div>Main Vault Page</div>
-      )}
-      {/*<div className="display-inline-block pad-4-tb">*/}
-      {/*  <DataTable*/}
-      {/*    headers={['location', 'username', 'password']}*/}
-      {/*    data={getMockData()}*/}
-      {/*    tableClass="vaultTable border-1 color-border-primary display-inline-block"*/}
-      {/*    thClass="position-sticky-t border-b-1 color-border-primary pad-2 color-bg-section barlow body-small uppercase condensed text-align-left"*/}
-      {/*    tdClass="pad-1-tb pad-2-lr color-bg-surface body body-small condensed"*/}
-      {/*  />*/}
-      {/*</div>*/}
+  if (isLoading) return <LoadingPage />;
+  if (error) return <ErrorPage error={error} />;
+
+  return (
+    <div className="flex-grow color-bg-primary color-text-primary body pad-3">
+      <div className="content-container margin-auto-lr row">
+        <VaultController
+          vaultState={vaultState}
+          className="col-4-md-up margin-2-r"
+        />
+        <VaultEntriesTable
+          vaultState={vaultState}
+          className="col-4-md-up margin-2-lr"
+        />
+        <VaultEntry
+          vaultState={vaultState}
+          className="col-4-md-up margin-2-l"
+        />
+      </div>
     </div>
   );
 };

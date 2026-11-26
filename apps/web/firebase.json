@@ -18,6 +18,9 @@
       "emailPassword": true
     }
   },
+  "database": {
+    "rules": "database.rules.json"
+  },
   "emulators": {
     "auth": {
       "port": 9099

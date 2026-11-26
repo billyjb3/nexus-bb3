@@ -20,7 +20,7 @@
   },
   "private": true,
   "overrides": {
-    "@billyjb3/global-react": "^1.5.0",
+    "@billyjb3/global-react": "1.6.1",
     "@billyjb3/global-styles": "^1.1.0",
     "@noble/hashes": "^2.4.0",
     "firebase": "^13.0.0",

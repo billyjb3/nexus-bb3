@@ -13,7 +13,7 @@
     "start-emulator": "firebase emulators:start"
   },
   "dependencies": {
-    "@billyjb3/global-react": "^1.5.0",
+    "@billyjb3/global-react": "1.6.1",
     "@nexus-bb3/ui": "*",
     "@nexus-bb3/core": "*",
     "firebase": "^13.0.0",

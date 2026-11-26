@@ -11,10 +11,14 @@ import { ButtonText } from '../../components';
 import './styles.scss';
 
 const LoginPage = () => {
+  const {
+    isLoading,
+    isError,
+    createAccount,
+    login,
+    isAuthenticated,
+  } = useAuthContext();
   const [isSignUp, setIsSignUp] = useState(false);
-  const [isLoading, setIsLoading] = useState(false);
-  const [isError, setIsError] = useState(false);
-  const { createAccount, login, isAuthenticated } = useAuthContext();
   const { push } = useRouter();
 
   useEffect(() => {
@@ -22,30 +26,9 @@ const LoginPage = () => {
   }, [isAuthenticated]);
 
   const handleSubmit = (formData) => {
-    setIsLoading(true);
-
     const { username, password } = formData;
-    if (isSignUp) {
-      createAccount(username, password)
-        .then(({ user }) => {
-          // push('/nexus');
-        })
-        .catch(({ errorCode, errorMessage }) => {
-          console.log(errorMessage);
-          setIsError(true);
-        })
-        .finally(() => setIsLoading(false));
-    } else {
-      login(username, password)
-        .then(({ user }) => {
-          // push('/nexus');
-        })
-        .catch(({ errorCode, errorMessage }) => {
-          console.log(errorMessage);
-          setIsError(true);
-        })
-        .finally(() => setIsLoading(false));
-    }
+    if (isSignUp) createAccount(username, password);
+    else login(username, password);
   }
 
   return (

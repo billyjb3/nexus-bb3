@@ -1,6 +1,6 @@
 import React from 'react';
 import { Router, AuthenticatedRoutes, PageRoute } from '@billyjb3/global-react';
-import { useAuth, AuthContext, useActivityTimeout } from '@nexus-bb3/core';
+import { useAuthState, AuthContext, useActivityTimeout } from '@nexus-bb3/core';
 import {
   LoginPage,
   NexusPage,
@@ -9,12 +9,13 @@ import {
   FileManagerPage,
   VaultApp,
 } from '@nexus-bb3/ui'
+import AuthenticatedContainer from './AuthenticatedContainer.jsx';
 
 const RootContainer = () => {
   const isDev = import.meta.env.DEV;
-  const authState = useAuth();
-  const { isAuthLoading, isAuthenticated, logout } = authState;
-  useActivityTimeout(5*60*1000, logout, !isDev && isAuthenticated);
+  const authState = useAuthState();
+  const { isLoading, isAuthenticated, logout } = authState;
+  useActivityTimeout(5*60*1000, logout, !isDev && isAuthenticated); // TODO: this should be moved into useAuthState
 
   return (
     <div className="height-page flex flex-column">
@@ -30,22 +31,10 @@ const RootContainer = () => {
           />
           <AuthenticatedRoutes
             isAuthenticated={isAuthenticated}
-            isLoading={isAuthLoading}
+            isLoading={isLoading}
             unauthenticatedRedirect="/login"
           >
-            <NavBar />
-            <PageRoute
-              path="/nexus"
-              Component={NexusPage}
-            />
-            <PageRoute
-              path="/vault"
-              Component={VaultApp}
-            />
-            <PageRoute
-              path="/file-manager"
-              Component={FileManagerPage}
-            />
+            <AuthenticatedContainer />
           </AuthenticatedRoutes>
         </Router>
       </AuthContext.Provider>

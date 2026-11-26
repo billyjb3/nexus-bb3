@@ -1,7 +1,9 @@
+@use '@nexus-bb3/project-styles' as project;
 
 .buttonText {
   padding: 0;
   background-color: inherit;
   cursor: pointer;
   border: none;
+  color: project.$colorTextLink;
 }

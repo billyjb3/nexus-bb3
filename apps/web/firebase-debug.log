@@ -1,57 +1,64 @@
-[debug] [2026-10-27T00:25:07.352Z] ----------------------------------------------------------------------
-[debug] [2026-10-27T00:25:07.355Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
-[debug] [2026-10-27T00:25:07.356Z] CLI Version:   15.34.0
-[debug] [2026-10-27T00:25:07.356Z] Platform:      win32
-[debug] [2026-10-27T00:25:07.356Z] Node Version:  v22.23.2
-[debug] [2026-10-27T00:25:07.356Z] Detected Agent: unknown
-[debug] [2026-10-27T00:25:07.356Z] Time:          Mon Oct 26 2026 20:25:07 GMT-0400 (Eastern Daylight Time)
-[debug] [2026-10-27T00:25:07.356Z] ----------------------------------------------------------------------
+[debug] [2026-11-11T18:07:58.979Z] ----------------------------------------------------------------------
+[debug] [2026-11-11T18:07:58.981Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2026-11-11T18:07:58.982Z] CLI Version:   15.34.0
+[debug] [2026-11-11T18:07:58.982Z] Platform:      win32
+[debug] [2026-11-11T18:07:58.982Z] Node Version:  v22.23.2
+[debug] [2026-11-11T18:07:58.982Z] Detected Agent: unknown
+[debug] [2026-11-11T18:07:58.982Z] Time:          Wed Nov 11 2026 13:07:58 GMT-0500 (Eastern Standard Time)
+[debug] [2026-11-11T18:07:58.982Z] ----------------------------------------------------------------------
 [debug] 
-[debug] [2026-10-27T00:25:08.509Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
-[debug] [2026-10-27T00:25:08.509Z] > authorizing via signed-in user (billyjbrewer3@gmail.com)
-[debug] [2026-10-27T00:25:08.586Z] java version "27.0.1.0.3" 2026-10-25
+[debug] [2026-11-11T18:08:00.171Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-11-11T18:08:00.171Z] > authorizing via signed-in user (billyjbrewer3@gmail.com)
+[debug] [2026-11-11T18:08:00.257Z] java version "27.0.1.0.3" 2026-10-25
 Java(TM) SE Runtime Environment (build 27.0.1.0.3+1-2)
+Java HotSpot(TM) 64-Bit Server VM (build 27.0.1.0.3+1-2, mixed mode, sharing)
 
-[debug] [2026-10-27T00:25:08.587Z] Java HotSpot(TM) 64-Bit Server VM (build 27.0.1.0.3+1-2, mixed mode, sharing)
-
-[debug] [2026-10-27T00:25:08.595Z] Parsed Java major version: 27
+[debug] [2026-11-11T18:08:00.266Z] Parsed Java major version: 27
 [info] i  emulators: Starting emulators: auth, database, hosting {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth, database, hosting"}}
-[debug] [2026-10-27T00:25:08.611Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
-[debug] [2026-10-27T00:25:08.612Z] [auth] Authentication Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
-[debug] [2026-10-27T00:25:08.612Z] [database] Database Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
-[debug] [2026-10-27T00:25:08.612Z] [hosting] Hosting Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
-[debug] [2026-10-27T00:25:08.612Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"database":[{"address":"127.0.0.1","family":"IPv4","port":9000}],"hosting":[{"address":"127.0.0.1","family":"IPv4","port":5000}]},"metadata":{"message":"assigned listening specs for emulators"}}
-[debug] [2026-10-27T00:25:08.615Z] Write emulator hub locator at C:\Users\billy\AppData\Local\Temp\hub-nexusbb3-d9637.json
-[debug] [2026-10-27T00:25:08.632Z] Checked if tokens are valid: true, expires at: 1793062615058
-[debug] [2026-10-27T00:25:08.632Z] Checked if tokens are valid: true, expires at: 1793062615058
-[debug] [2026-10-27T00:25:08.633Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 [none]
-[debug] [2026-10-27T00:25:08.980Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 200
-[debug] [2026-10-27T00:25:08.981Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 {"projectId":"nexusbb3-d9637","projectNumber":"812803697745","displayName":"nexusbb3","name":"projects/nexusbb3-d9637","resources":{"hostingSite":"nexusbb3-d9637","realtimeDatabaseInstance":"nexusbb3-d9637-default-rtdb"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_02a2e58a-68d4-4a54-8324-9b5b28cc35a9"}
-[debug] [2026-10-27T00:25:08.981Z] database rules config:  []
-[warn] !  database: Did not find a Realtime Database rules file specified in a firebase.json config file. The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration. {"metadata":{"emulator":{"name":"database"},"message":"Did not find a Realtime Database rules file specified in a firebase.json config file. The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration."}}
-[debug] [2026-10-27T00:25:08.982Z] Ignoring unsupported arg: projectId {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: projectId"}}
-[debug] [2026-10-27T00:25:08.982Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: auto_download"}}
-[debug] [2026-10-27T00:25:08.982Z] Ignoring unsupported arg: rules {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: rules"}}
-[debug] [2026-10-27T00:25:08.983Z] Starting Database Emulator with command {"binary":"java","args":["-Duser.language=en","-jar","C:\\Users\\billy\\.cache\\firebase\\emulators\\firebase-database-emulator-v4.11.2.jar","--host","127.0.0.1","--port",9000,"--single_project_mode","Warning"],"optionalArgs":["port","host","functions_emulator_port","functions_emulator_host","single_project_mode"],"joinArgs":false,"shell":false,"port":9000} {"metadata":{"emulator":{"name":"database"},"message":"Starting Database Emulator with command {\"binary\":\"java\",\"args\":[\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\billy\\\\.cache\\\\firebase\\\\emulators\\\\firebase-database-emulator-v4.11.2.jar\",\"--host\",\"127.0.0.1\",\"--port\",9000,\"--single_project_mode\",\"Warning\"],\"optionalArgs\":[\"port\",\"host\",\"functions_emulator_port\",\"functions_emulator_host\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":9000}"}}
+[debug] [2026-11-11T18:08:00.282Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-11-11T18:08:00.282Z] [auth] Authentication Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-11-11T18:08:00.282Z] [database] Database Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-11-11T18:08:00.282Z] [hosting] Hosting Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-11-11T18:08:00.282Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"database":[{"address":"127.0.0.1","family":"IPv4","port":9000}],"hosting":[{"address":"127.0.0.1","family":"IPv4","port":5000}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-11-11T18:08:00.286Z] Write emulator hub locator at C:\Users\billy\AppData\Local\Temp\hub-nexusbb3-d9637.json
+[debug] [2026-11-11T18:08:00.302Z] Checked if tokens are valid: false, expires at: 1794420069555
+[debug] [2026-11-11T18:08:00.302Z] Checked if tokens are valid: false, expires at: 1794420069555
+[debug] [2026-11-11T18:08:00.302Z] > refreshing access token with scopes: []
+[debug] [2026-11-11T18:08:00.304Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-11-11T18:08:00.305Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-11-11T18:08:00.399Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-11-11T18:08:00.399Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-11-11T18:08:00.412Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 [none]
+[debug] [2026-11-11T18:08:00.641Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 200
+[debug] [2026-11-11T18:08:00.642Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 {"projectId":"nexusbb3-d9637","projectNumber":"812803697745","displayName":"nexusbb3","name":"projects/nexusbb3-d9637","resources":{"hostingSite":"nexusbb3-d9637","realtimeDatabaseInstance":"nexusbb3-d9637-default-rtdb"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_02a2e58a-68d4-4a54-8324-9b5b28cc35a9"}
+[debug] [2026-11-11T18:08:00.642Z] database rules config:  [{"instance":"nexusbb3-d9637-default-rtdb","rules":"C:\\Users\\billy\\Desktop\\Workspace\\nexus-bb3\\apps\\web\\database.rules.json"}]
+[debug] [2026-11-11T18:08:00.645Z] Ignoring unsupported arg: projectId {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: projectId"}}
+[debug] [2026-11-11T18:08:00.645Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-11-11T18:08:00.645Z] Ignoring unsupported arg: rules {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: rules"}}
+[debug] [2026-11-11T18:08:00.645Z] Starting Database Emulator with command {"binary":"java","args":["-Duser.language=en","-jar","C:\\Users\\billy\\.cache\\firebase\\emulators\\firebase-database-emulator-v4.11.2.jar","--host","127.0.0.1","--port",9000,"--single_project_mode","Warning"],"optionalArgs":["port","host","functions_emulator_port","functions_emulator_host","single_project_mode"],"joinArgs":false,"shell":false,"port":9000} {"metadata":{"emulator":{"name":"database"},"message":"Starting Database Emulator with command {\"binary\":\"java\",\"args\":[\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\billy\\\\.cache\\\\firebase\\\\emulators\\\\firebase-database-emulator-v4.11.2.jar\",\"--host\",\"127.0.0.1\",\"--port\",9000,\"--single_project_mode\",\"Warning\"],\"optionalArgs\":[\"port\",\"host\",\"functions_emulator_port\",\"functions_emulator_host\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":9000}"}}
 [info] i  database: Database Emulator logging to database-debug.log {"metadata":{"emulator":{"name":"database"},"message":"Database Emulator logging to \u001b[1mdatabase-debug.log\u001b[22m"}}
-[debug] [2026-10-27T00:25:16.152Z] Checked if tokens are valid: true, expires at: 1793062615058
-[debug] [2026-10-27T00:25:16.152Z] Checked if tokens are valid: true, expires at: 1793062615058
-[debug] [2026-10-27T00:25:16.152Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/nexusbb3-d9637/sites 
-[debug] [2026-10-27T00:25:16.624Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/nexusbb3-d9637/sites 200
-[debug] [2026-10-27T00:25:16.624Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/nexusbb3-d9637/sites {"sites":[{"name":"projects/nexusbb3-d9637/sites/nexusbb3-d9637","defaultUrl":"https://nexusbb3-d9637.web.app","appId":"1:812803697745:web:fed54a9e99eb22e5ccdc70","type":"DEFAULT_SITE"}]}
-[debug] [2026-10-27T00:25:16.624Z] Checked if tokens are valid: true, expires at: 1793062615058
-[debug] [2026-10-27T00:25:16.624Z] Checked if tokens are valid: true, expires at: 1793062615058
-[debug] [2026-10-27T00:25:16.624Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637/webApps/1:812803697745:web:fed54a9e99eb22e5ccdc70/config [none]
-[debug] [2026-10-27T00:25:17.011Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637/webApps/1:812803697745:web:fed54a9e99eb22e5ccdc70/config 200
-[debug] [2026-10-27T00:25:17.011Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637/webApps/1:812803697745:web:fed54a9e99eb22e5ccdc70/config {"projectId":"nexusbb3-d9637","appId":"1:812803697745:web:fed54a9e99eb22e5ccdc70","databaseURL":"https://nexusbb3-d9637-default-rtdb.firebaseio.com","storageBucket":"nexusbb3-d9637.firebasestorage.app","apiKey":"AIzaSyCfRZXE9DVuDGUFCEa9B1nu66SA4nRyF0A","authDomain":"nexusbb3-d9637.firebaseapp.com","messagingSenderId":"812803697745","projectNumber":"812803697745","version":"2"}
-[debug] [2026-10-27T00:25:17.014Z] Checked if tokens are valid: true, expires at: 1793062615058
-[debug] [2026-10-27T00:25:17.014Z] Checked if tokens are valid: true, expires at: 1793062615058
-[debug] [2026-10-27T00:25:17.014Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 [none]
-[debug] [2026-10-27T00:25:17.223Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 200
-[debug] [2026-10-27T00:25:17.223Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 {"projectId":"nexusbb3-d9637","projectNumber":"812803697745","displayName":"nexusbb3","name":"projects/nexusbb3-d9637","resources":{"hostingSite":"nexusbb3-d9637","realtimeDatabaseInstance":"nexusbb3-d9637-default-rtdb"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_02a2e58a-68d4-4a54-8324-9b5b28cc35a9"}
+[debug] [2026-11-11T18:08:07.736Z] Checked if tokens are valid: true, expires at: 1794424079399
+[debug] [2026-11-11T18:08:07.736Z] Checked if tokens are valid: true, expires at: 1794424079399
+[debug] [2026-11-11T18:08:07.736Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/nexusbb3-d9637/sites 
+[debug] [2026-11-11T18:08:08.863Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/nexusbb3-d9637/sites 200
+[debug] [2026-11-11T18:08:08.863Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/nexusbb3-d9637/sites {"sites":[{"name":"projects/nexusbb3-d9637/sites/nexusbb3-d9637","defaultUrl":"https://nexusbb3-d9637.web.app","appId":"1:812803697745:web:fed54a9e99eb22e5ccdc70","type":"DEFAULT_SITE"}]}
+[debug] [2026-11-11T18:08:08.863Z] Checked if tokens are valid: true, expires at: 1794424079399
+[debug] [2026-11-11T18:08:08.863Z] Checked if tokens are valid: true, expires at: 1794424079399
+[debug] [2026-11-11T18:08:08.864Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637/webApps/1:812803697745:web:fed54a9e99eb22e5ccdc70/config [none]
+[debug] [2026-11-11T18:08:09.344Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637/webApps/1:812803697745:web:fed54a9e99eb22e5ccdc70/config 200
+[debug] [2026-11-11T18:08:09.344Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637/webApps/1:812803697745:web:fed54a9e99eb22e5ccdc70/config {"projectId":"nexusbb3-d9637","appId":"1:812803697745:web:fed54a9e99eb22e5ccdc70","databaseURL":"https://nexusbb3-d9637-default-rtdb.firebaseio.com","storageBucket":"nexusbb3-d9637.firebasestorage.app","apiKey":"AIzaSyCfRZXE9DVuDGUFCEa9B1nu66SA4nRyF0A","authDomain":"nexusbb3-d9637.firebaseapp.com","messagingSenderId":"812803697745","projectNumber":"812803697745","version":"2"}
+[debug] [2026-11-11T18:08:09.349Z] Checked if tokens are valid: true, expires at: 1794424079399
+[debug] [2026-11-11T18:08:09.349Z] Checked if tokens are valid: true, expires at: 1794424079399
+[debug] [2026-11-11T18:08:09.349Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 [none]
+[debug] [2026-11-11T18:08:09.514Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 200
+[debug] [2026-11-11T18:08:09.514Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/nexusbb3-d9637 {"projectId":"nexusbb3-d9637","projectNumber":"812803697745","displayName":"nexusbb3","name":"projects/nexusbb3-d9637","resources":{"hostingSite":"nexusbb3-d9637","realtimeDatabaseInstance":"nexusbb3-d9637-default-rtdb"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_02a2e58a-68d4-4a54-8324-9b5b28cc35a9"}
 [info] i  hosting[nexusbb3-d9637]: Serving hosting files from: dist {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mdist\u001b[22m"}}
 [info] +  hosting[nexusbb3-d9637]: Local server: http://127.0.0.1:5000 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://127.0.0.1:5000\u001b[22m\u001b[24m"}}
-[debug] [2026-10-27T00:25:17.247Z] Could not find VSCode notification endpoint: TypeError: fetch failed. If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[debug] [2026-11-11T18:08:09.532Z] >>> [apiv2][query] PUT http://127.0.0.1:9000/.settings/rules.json ns=nexusbb3-d9637-default-rtdb
+[debug] [2026-11-11T18:08:09.532Z] >>> [apiv2][body] PUT http://127.0.0.1:9000/.settings/rules.json "{\r\n  \"rules\": {\r\n    \"$uid\": {\r\n      \".read\": \"$uid === auth.uid\",\r\n      \".write\": \"$uid === auth.uid\"\r\n    }\r\n  }\r\n}"
+[debug] [2026-11-11T18:08:09.576Z] <<< [apiv2][status] PUT http://127.0.0.1:9000/.settings/rules.json 200
+[debug] [2026-11-11T18:08:09.577Z] <<< [apiv2][body] PUT http://127.0.0.1:9000/.settings/rules.json {"status":"ok"}
+[debug] [2026-11-11T18:08:09.580Z] Could not find VSCode notification endpoint: TypeError: fetch failed. If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
 [info] 
 ┌─────────────────────────────────────────────────────────────┐
 │ ✔  All emulators ready! It is now safe to connect your app. │

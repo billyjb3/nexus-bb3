@@ -1,0 +1,1 @@
+export * from './vaultEntryConfig.js';
